@@ -9,7 +9,7 @@ public class HealthBar : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        TotalHealthBar.fillAmount = PlayerHealth.CurrentHealth / 5;
+        CurrentHealthBar.fillAmount = PlayerHealth.CurrentHealth / 5;
     }
 
     // Update is called once per frame
