@@ -1,7 +1,11 @@
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class Player : MonoBehaviour
 {
+    [Header("Звуки игрока")]
+    public AudioSource PlayerAudio;
+    public AudioClip JumpSound;
+    public AudioSource WalkSound;
     [Header("Настройка движения")]
     public float speed = 5f; //Скорость бега
     public float jumpForce = 6f; //Сила прыжка
@@ -19,6 +23,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         //Находим компонент физики один раз при старте
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
+        PlayerAudio = GetComponent<AudioSource>();
     }
 
 
@@ -39,6 +44,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            PlayerAudio.PlayOneShot(JumpSound);
         }
 
         if (anim != null)
@@ -50,6 +56,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     }
     private void Flip()
     {
+        FootSteps();
         if (horizontal_input > 0)
         {
             transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
@@ -69,4 +76,27 @@ public class NewMonoBehaviourScript : MonoBehaviour
             Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
         }
     }
+    private void FootSteps()
+    {
+        if (WalkSound == null)
+        {
+            return;
+        }
+        bool IsWalking = isGrounded && Mathf.Abs(horizontal_input) > 0.1f;
+        if (IsWalking)
+        {
+            if (!WalkSound.isPlaying)
+            {
+                WalkSound.Play();
+            }
+        }
+        else
+        {
+            if (WalkSound.isPlaying)
+            {
+                WalkSound.Stop();
+            }
+        }
+    }
+        
 }
