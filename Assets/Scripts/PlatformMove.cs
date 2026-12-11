@@ -17,5 +17,16 @@ public class PlatformMove : MonoBehaviour
     void Update()
     {
         transform.position = Vector3.MoveTowards(transform.position, TargetPos, speed*Time.deltaTime); //после этого платформа уезжает
+        if (transform.position == TargetPos)
+        {
+            if (TargetPos == FinishPoint.position)
+            {
+                TargetPos = StartPoint.position;
+            }
+            else
+            {
+                TargetPos = FinishPoint.position;
+            }
+        }
     }
 }
