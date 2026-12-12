@@ -28,5 +28,19 @@ public class PlatformMove : MonoBehaviour
                 TargetPos = FinishPoint.position;
             }
         }
+        
+    }
+    private void OnDrawGizmos() 
+    {
+        Gizmos.color = Color.white;
+        Gizmos.DrawLine(StartPoint.position, FinishPoint.position);
+    }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        collision.transform.SetParent(transform);
+    }
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        collision.transform.SetParent(null);
     }
 }
