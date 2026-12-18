@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 6d5a1c04a23d2c14cae3f4f15f18dd91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6054120281842928977
+    second: Botoes_de_Interface_-_Pixel_Art_0
+  - first:
+      213: 7504626929086876312
+    second: Botoes_de_Interface_-_Pixel_Art_1
+  - first:
+      213: 689285333816964415
+    second: Botoes_de_Interface_-_Pixel_Art_2
+  - first:
+      213: 2576758467464800107
+    second: Botoes_de_Interface_-_Pixel_Art_3
+  - first:
+      213: -3464761208195255137
+    second: Botoes_de_Interface_-_Pixel_Art_4
+  - first:
+      213: 2284799979514266124
+    second: Botoes_de_Interface_-_Pixel_Art_5
+  - first:
+      213: 4408740488529158350
+    second: Botoes_de_Interface_-_Pixel_Art_6
+  - first:
+      213: -3981932684030307544
+    second: Botoes_de_Interface_-_Pixel_Art_7
+  - first:
+      213: -6108764773472402140
+    second: Botoes_de_Interface_-_Pixel_Art_8
+  - first:
+      213: 6207074187953203858
+    second: Botoes_de_Interface_-_Pixel_Art_9
+  - first:
+      213: 6093486364593465174
+    second: Botoes_de_Interface_-_Pixel_Art_10
+  - first:
+      213: 570042187787014001
+    second: Botoes_de_Interface_-_Pixel_Art_11
+  - first:
+      213: 6825316401565746878
+    second: Botoes_de_Interface_-_Pixel_Art_12
+  - first:
+      213: 3117228209199429885
+    second: Botoes_de_Interface_-_Pixel_Art_13
+  - first:
+      213: 9197220372829815325
+    second: Botoes_de_Interface_-_Pixel_Art_14
+  - first:
+      213: 5963607852244921482
+    second: Botoes_de_Interface_-_Pixel_Art_15
+  - first:
+      213: -5776772766989978687
+    second: Botoes_de_Interface_-_Pixel_Art_16
+  - first:
+      213: 8039431195544395901
+    second: Botoes_de_Interface_-_Pixel_Art_17
+  - first:
+      213: -3789372281811972703
+    second: Botoes_de_Interface_-_Pixel_Art_18
+  - first:
+      213: -2276938383392939121
+    second: Botoes_de_Interface_-_Pixel_Art_19
+  - first:
+      213: -2058421195479024865
+    second: Botoes_de_Interface_-_Pixel_Art_20
+  - first:
+      213: -994358190877323275
+    second: Botoes_de_Interface_-_Pixel_Art_21
+  - first:
+      213: 2355167290612930397
+    second: Botoes_de_Interface_-_Pixel_Art_22
+  - first:
+      213: -7853731758922653825
+    second: Botoes_de_Interface_-_Pixel_Art_23
+  - first:
+      213: 2143130033228228512
+    second: Botoes_de_Interface_-_Pixel_Art_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 3551
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2b3450ea17bfba0800000000000000
+      internalID: -6054120281842928977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_1
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 3551
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89acd084e6ac52860800000000000000
+      internalID: 7504626929086876312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_2
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 3551
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35fb0feb55d09900800000000000000
+      internalID: 689285333816964415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_3
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 3039
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6728358c2c72c320800000000000000
+      internalID: 2576758467464800107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_4
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 3039
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94f7f9c902baefc0800000000000000
+      internalID: -3464761208195255137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_5
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 3039
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0284c9d97d35bf10800000000000000
+      internalID: 2284799979514266124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_6
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 2527
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0a9a5ad1efe2d30800000000000000
+      internalID: 4408740488529158350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_7
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 2527
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8231bd032555db8c0800000000000000
+      internalID: -3981932684030307544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_8
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 2527
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42502ccddce493ba0800000000000000
+      internalID: -6108764773472402140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_9
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 2015
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a62736615f32650800000000000000
+      internalID: 6207074187953203858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_10
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 2015
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657a74d5099609450800000000000000
+      internalID: 6093486364593465174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_11
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 2015
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f080e795239e700800000000000000
+      internalID: 570042187787014001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_12
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1407
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb649faea1568be50800000000000000
+      internalID: 6825316401565746878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_13
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1407
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8b82d5a8e924b20800000000000000
+      internalID: 3117228209199429885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_14
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1407
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12c18b333713af70800000000000000
+      internalID: 9197220372829815325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_15
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1119
+        width: 1666
+        height: 834
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ce9ccbebdf2c250800000000000000
+      internalID: 5963607852244921482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 799
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3796b66c7c4dfa0800000000000000
+      internalID: -5776772766989978687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_17
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 799
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d702e9ed31cc19f60800000000000000
+      internalID: 8039431195544395901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_18
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 799
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adc2e49cf1796bc0800000000000000
+      internalID: -3789372281811972703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_19
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 543
+        width: 1250
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f836962aa90b660e0800000000000000
+      internalID: -2276938383392939121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_20
+      rect:
+        serializedVersion: 2
+        x: 3455
+        y: 543
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b765524d40f63e0800000000000000
+      internalID: -2058421195479024865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_21
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 191
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffc1456e745332f0800000000000000
+      internalID: -994358190877323275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_22
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 191
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d575a9f2c2c3fa020800000000000000
+      internalID: 2355167290612930397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_23
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 191
+        width: 546
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f163c7390f10390800000000000000
+      internalID: -7853731758922653825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Botoes_de_Interface_-_Pixel_Art_24
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 31
+        width: 1826
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a72a02196dedbd10800000000000000
+      internalID: 2143130033228228512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Botoes_de_Interface_-_Pixel_Art_0: -6054120281842928977
+      Botoes_de_Interface_-_Pixel_Art_1: 7504626929086876312
+      Botoes_de_Interface_-_Pixel_Art_10: 6093486364593465174
+      Botoes_de_Interface_-_Pixel_Art_11: 570042187787014001
+      Botoes_de_Interface_-_Pixel_Art_12: 6825316401565746878
+      Botoes_de_Interface_-_Pixel_Art_13: 3117228209199429885
+      Botoes_de_Interface_-_Pixel_Art_14: 9197220372829815325
+      Botoes_de_Interface_-_Pixel_Art_15: 5963607852244921482
+      Botoes_de_Interface_-_Pixel_Art_16: -5776772766989978687
+      Botoes_de_Interface_-_Pixel_Art_17: 8039431195544395901
+      Botoes_de_Interface_-_Pixel_Art_18: -3789372281811972703
+      Botoes_de_Interface_-_Pixel_Art_19: -2276938383392939121
+      Botoes_de_Interface_-_Pixel_Art_2: 689285333816964415
+      Botoes_de_Interface_-_Pixel_Art_20: -2058421195479024865
+      Botoes_de_Interface_-_Pixel_Art_21: -994358190877323275
+      Botoes_de_Interface_-_Pixel_Art_22: 2355167290612930397
+      Botoes_de_Interface_-_Pixel_Art_23: -7853731758922653825
+      Botoes_de_Interface_-_Pixel_Art_24: 2143130033228228512
+      Botoes_de_Interface_-_Pixel_Art_3: 2576758467464800107
+      Botoes_de_Interface_-_Pixel_Art_4: -3464761208195255137
+      Botoes_de_Interface_-_Pixel_Art_5: 2284799979514266124
+      Botoes_de_Interface_-_Pixel_Art_6: 4408740488529158350
+      Botoes_de_Interface_-_Pixel_Art_7: -3981932684030307544
+      Botoes_de_Interface_-_Pixel_Art_8: -6108764773472402140
+      Botoes_de_Interface_-_Pixel_Art_9: 6207074187953203858
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

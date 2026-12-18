@@ -21,5 +21,5 @@ public class Health : MonoBehaviour
     {
         CurrentHealth = Mathf.Clamp(CurrentHealth + _add, 0, StartingHealth);
     }
-    
+        
 }
